@@ -1,0 +1,1 @@
+Learning project for building a basic data pipeline using Python, SQL, and SQLite.
