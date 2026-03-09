@@ -1,19 +1,17 @@
-Mini ETL Pipeline Project
+# Ecommerce Data Pipeline
 
-This project demonstrates a simple ETL pipeline built with Python.
+This project demonstrates a simple data pipeline using Python and SQL.
 
-Steps:
-1. Extract raw ecommerce order data
-2. Transform and clean data
-3. Load processed data into SQLite database
+## Features
 
-Features:
-- Logging
-- Error handling
-- Data quality checks
-- Row count monitoring
+- ETL pipeline
+- SQLite database
+- Data analysis queries
+- Revenue visualization
 
-Tech stack:
-Python
-Pandas
-SQLite
+## Tools
+
+- Python
+- SQLite
+- Pandas
+- Matplotlib
