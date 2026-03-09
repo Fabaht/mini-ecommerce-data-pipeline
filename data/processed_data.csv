@@ -1,0 +1,6 @@
+order_id,customer_id,product_id,quantity,price,order_date,payment_method,total_amount
+1001,201,301,2,15.99,2025-03-01,credit_card,31.98
+1002,202,302,1,49.99,2025-03-01,paypal,49.99
+1003,201,303,3,9.99,2025-03-02,credit_card,29.97
+1004,203,301,1,15.99,2025-03-02,bank_transfer,15.99
+1005,204,304,2,25.5,2025-03-03,credit_card ,51.0
